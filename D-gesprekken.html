@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="nl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Gesprekken • Mijn POP</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Pacifico&family=Plus+Jakarta+Sans:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="CSS/D-gesprekken.css">
+  <style>
+    :root {
+      --bg:#fff7fb;
+      --card:#ffffff;
+      --ink:#251527;
+      --muted:#6b6570;
+      --p50:#ffe9f5;
+      --p100:#ffd3ea;
+      --p200:#ffadd7;
+      --p300:#ff84c3;
+      --p400:#ff5aad;
+      --p500:#ff2e97;
+      --p600:#e12586;
+      --p700:#b01b69;
+      --radius:22px;
+      --shadow:0 20px 50px rgba(255,46,151,.18);
+    }
+    * { box-sizing:border-box }
+    html,body { height:100% }
+    body {
+      margin:0;
+      font-family:'Plus Jakarta Sans', system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+      color:var(--ink);
+      background:
+        radial-gradient(700px 400px at -10% -10%, var(--p100), transparent 60%),
+        radial-gradient(600px 500px at 110% 0%, var(--p50), transparent 60%),
+        linear-gradient(180deg, #fff, var(--bg));
+      display:flex; flex-direction:column;
+    }
+    a { color:var(--p600) }
+    header {
+      position:sticky; top:0; z-index:50;
+      background:rgba(255,255,255,.7); backdrop-filter: blur(10px);
+      border-bottom:1px solid var(--p100);
+    }
+    .container { max-width:1100px; margin:0 auto; padding:18px }
+    nav { display:flex; gap:14px; align-items:center; justify-content:space-between; flex-wrap:wrap }
+    .brand { display:flex; align-items:center; gap:10px; font-family:'Pacifico', cursive; font-size:28px; color:var(--p700) }
+    .navlinks a {
+      text-decoration:none; color:var(--ink); font-weight:700;
+      padding:10px 14px; border-radius:999px;
+    }
+    .navlinks a:hover { background:var(--p100) }
+    .btn {
+      display:inline-block; text-decoration:none; font-weight:800;
+      padding:12px 18px; background:linear-gradient(135deg,var(--p500),var(--p600)); color:white;
+      border-radius:16px; box-shadow:var(--shadow);
+    }
+    h1,h2,h3 { color:var(--p700); margin:0 0 10px }
+    h1 { font-family:'Pacifico', cursive; font-size:44px }
+    h2 { font-size:26px }
+    h3 { font-size:20px }
+    p { color:#2f2433; line-height:1.7 }
+    .card {
+      background:var(--card); border:1px solid var(--p100);
+      border-radius:var(--radius); padding:20px; box-shadow:var(--shadow);
+    }
+    .grid { display:grid; gap:18px }
+    .grid-3 { grid-template-columns:repeat(auto-fit,minmax(230px,1fr)) }
+    .hero { display:grid; grid-template-columns:1.2fr 1fr; gap:22px; align-items:center; padding:26px 0 }
+    .blob {
+      min-height:220px; border-radius:30px; border:1px solid var(--p100);
+      background:
+        radial-gradient(200px 160px at 20% 30%, var(--p300), transparent 60%),
+        radial-gradient(220px 180px at 72% 40%, var(--p200), transparent 60%),
+        radial-gradient(180px 160px at 60% 80%, var(--p50), transparent 60%),
+        linear-gradient(135deg,#fff,var(--bg));
+      box-shadow:var(--shadow);
+    }
+    footer { margin-top:auto; background:#fff; border-top:1px solid var(--p100) }
+    .muted { color:var(--muted) }
+    table { width:100%; border-collapse:separate; border-spacing:0; overflow:hidden }
+    th,td { padding:12px 10px; border-bottom:1px solid var(--p100); text-align:left; vertical-align:top }
+    th { background:var(--p100); color:#4a2543 }
+    .status { font-weight:800 }
+    .gallery { display:grid; grid-template-columns:repeat(auto-fit,minmax(160px,1fr)); gap:12px }
+    .gallery img { width:100%; height:160px; object-fit:cover; border-radius:16px; border:1px solid var(--p100) }
+    .note { padding:10px 14px; border-radius:12px; background:var(--p50); border:1px dashed var(--p200); color:#5a3a52 }
+  </style>
+</head>
+<body>
+<header>
+  <div class="container">
+    <nav>
+      <div class="brand">🌸 Mijn POP</div>
+      <div class="navlinks">
+        <a href="A-homepage.html">Home</a>
+        <a href="B-voorstellen.html">Voorstellen</a>
+        <a href="C-solicitatie.html">Solicitatie</a>
+        <a href="D-gesprekken.html">Gesprekken</a>
+        <a href="E-opdrachten.html">Opdrachten</a>
+      </div>
+    </nav>
+  </div>
+</header>
+<main class="container">
+
+<section class="card">
+  <h2>Gesprekken log 🗣️</h2>
+  <p class="muted">Read-only. Pas de rijen hieronder aan in dit bestand.</p>
+  <table>
+    <thead>
+      <tr>
+        <th>Datum</th>
+        <th>Onderwerp</th>
+        <th>Notities</th>
+        <th>Link</th>
+      </tr>
+    </thead>
+    <tbody>
+      <!-- Voeg of wijzig je rijen hieronder -->
+      <tr>
+        <td>2025-09-10</td>
+        <td>Voortgangsgesprek</td>
+        <td>Korte samenvatting van afspraken en verbeterpunten.</td>
+        <td><a href="#" target="_blank" rel="noopener">Document</a></td>
+      </tr>
+      <tr>
+        <td>2025-09-24</td>
+        <td>Coachmoment</td>
+        <td>Reflectie op weekdoelen, wat ging goed/minder.</td>
+        <td></td>
+      </tr>
+    </tbody>
+  </table>
+</section>
+
+</main>
+<footer>
+  <div class="container">
+    <p class="muted">© 2025 Mijn POP • Gemaakt met 💖</p>
+  </div>
+</footer>
+</body>
+</html>
